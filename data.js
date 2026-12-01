@@ -270,7 +270,7 @@ window.FACILITIES = [
     "free_scope": "入館無料。イベントの参加条件は個別案内を確認。",
     "access": "花小金井駅入口から東久留米駅西口行き西武バス、「ガスミュージアム入口」下車徒歩3分。無料駐車場30台。",
     "reservation": "団体は公式の申込用紙で事前申込み。",
-    "notes": "ガス灯や暮らしの道具を見比べたい日に。年末年始の未確認日を無料開館と表示しないため日付検索は2026年11月末まで。",
+    "notes": "ガス灯や暮らしの道具を見比べたい日に。年末年始の未確認日を無料開館と表示しないため日付検索は2026年12月20日まで。",
     "source_url": "https://www.gasmuseum.jp/access/"
   },
   "closed_weekdays": [
@@ -282,7 +282,7 @@ window.FACILITIES = [
   "holiday_shifted_closure_weekdays": [
     1
   ],
-  "schedule_confirmed_until": "2026-11-30",
+  "schedule_confirmed_until": "2026-12-20",
   "verification_sources": [
     "https://www.gasmuseum.jp/access/",
     "https://www.gasmuseum.jp/gallery/",
