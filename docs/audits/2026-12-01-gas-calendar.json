@@ -1,0 +1,14 @@
+{
+  "facility_id": "kodaira-gas-museum",
+  "checked_at": "2026-12-01",
+  "sources": [
+    "https://www.gasmuseum.jp/access/",
+    "https://www.gasmuseum.jp/topics/"
+  ],
+  "confirmed": [
+    "10:00-17:00",
+    "入館無料",
+    "月曜休館、祝日月曜は翌日休館"
+  ],
+  "scope": "12/20までの通常日程。年末年始具体日付未確認のため12/21以降を拡張しない"
+}
