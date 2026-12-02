@@ -218,7 +218,7 @@ window.FACILITIES = [
     "free_scope": "入館無料。ショップの購入は別料金。",
     "access": "西大井駅徒歩約4分、大井町駅徒歩約12分。来館者駐車場なし。",
     "reservation": "個人見学は予約不要。30名を超える団体は事前連絡。",
-    "notes": "カメラや光学技術に関心がある人の土曜候補。日曜は休館です。指定休館の確認範囲を超えるため日付検索は2026年11月末まで。",
+    "notes": "カメラや光学技術に関心がある人の土曜候補。日曜は休館です。年末の指定休館は再確認が必要なため日付検索は2026年12月19日まで。",
     "source_url": "https://www.jp.nikon.com/company/corporate/museum/guide/"
   },
   "closed_weekdays": [
@@ -226,7 +226,7 @@ window.FACILITIES = [
     1
   ],
   "closed_holidays": true,
-  "schedule_confirmed_until": "2026-11-30",
+  "schedule_confirmed_until": "2026-12-19",
   "verification_sources": [
     "https://www.jp.nikon.com/company/corporate/museum/guide/",
     "https://www.jp.nikon.com/company/news/2026/0910_01/"
