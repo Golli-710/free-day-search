@@ -182,6 +182,7 @@ window.FACILITIES = [
 },
 {
   "facility_id": "nikon-museum",
+  "photo": {"path": "assets/photos/nikon-museum.webp", "author": "4300streetcar", "source_url": "https://commons.wikimedia.org/wiki/File:Nikon_Headquarters_and_Museum_June_2025_1.jpg", "license": "CC BY 4.0", "license_url": "https://creativecommons.org/licenses/by/4.0/", "photographed_at": "2025-06-05", "checked_at": "2026-12-03", "changes": "縮小・WebP圧縮", "alt": "ニコンミュージアムが入る西大井のニコン本社外観", "width": 960, "height": 640},
   "name": "ニコンミュージアム",
   "prefecture": "東京都",
   "municipality": "品川区",
@@ -291,6 +292,7 @@ window.FACILITIES = [
 },
 {
   "facility_id": "suginami-animation-museum",
+  "photo": {"path": "assets/photos/suginami-animation-museum.webp", "author": "Asanagi", "source_url": "https://commons.wikimedia.org/wiki/File:Suginami_Kaikan_2024-08-26.jpg", "license": "CC0", "license_url": "https://creativecommons.org/publicdomain/zero/1.0/", "photographed_at": "2024-08-26", "checked_at": "2026-12-03", "changes": "縮小・WebP圧縮", "alt": "杉並アニメーションミュージアムが入る杉並会館の外観", "width": 1000, "height": 750},
   "name": "東京工芸大学 杉並アニメーションミュージアム",
   "prefecture": "東京都",
   "municipality": "杉並区",
