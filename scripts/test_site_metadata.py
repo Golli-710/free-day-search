@@ -28,6 +28,18 @@ def build_site(output, verification=""):
 
 
 class SiteMetadataTests(unittest.TestCase):
+    def test_comparison_does_not_invent_reservation_or_hide_audience(self):
+        facility = dict(prepare_site.facility_data()[0])
+        facility["visit_info"] = {"status": "pending", "reservation": "予約不要", "access": "未確認の駅"}
+        rule = {"type": "always_free", "audience": "市内在住者", "eligibility": {"adult_eligible": True, "adult_general": False}}
+        markup = prepare_site.museum_comparison_html([(facility, None, [rule])], BASE)
+        self.assertIn("市内在住者", markup)
+        self.assertIn("対象条件付きで無料", markup)
+        self.assertIn("予約の要否は公式サイトで確認", markup)
+        self.assertNotIn("予約不要", markup)
+        self.assertNotIn("未確認の駅", markup)
+        self.assertIn("facility/" + facility["facility_id"] + "/", markup)
+
     def test_always_free_page_excludes_conditional_and_unverified_facilities(self):
         with tempfile.TemporaryDirectory() as directory:
             output = Path(directory) / 'site'

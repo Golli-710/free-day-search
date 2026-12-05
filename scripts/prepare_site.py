@@ -293,6 +293,30 @@ def calendar_link(base, page_path):
     return base + '?' + urlencode(params)
 
 
+def museum_comparison_html(facilities, base):
+    """One comparison card per eligible facility; preserve conditional free rules."""
+    items = []
+    for f, event_date, event_rules in facilities:
+        info = f.get("visit_info", {})
+        confirmed = info.get("status") == "confirmed" and str(info.get("source_url", "")).startswith("https://")
+        access = info.get("access") if confirmed else None
+        reservation = info.get("reservation") if confirmed else None
+        always = any(r.get("type") == "always_free" for r in event_rules)
+        conditional = any(eligible(r) == "conditional" for r in event_rules)
+        badge = "対象条件付きで無料" if conditional else "通常の開館日に無料" if always else "特定日に無料"
+        free_day = human_date(event_date) if event_date else "開館日・無料範囲を確認"
+        detail = base + "facility/" + quote(f["facility_id"]) + "/"
+        audience = "・".join(dict.fromkeys(r.get("audience", "") for r in event_rules if r.get("audience"))) or "大人・一般"
+        fields = [("対象者", audience), ("無料になる範囲", f.get("free_conditions") or "公式情報をご確認ください"),
+                  ("行きやすさ", access or "アクセス情報は詳細・公式サイトで確認"),
+                  ("開館時間", f.get("hours") or "公式情報をご確認ください"),
+                  ("休館日", f.get("closed") or "公式情報をご確認ください"),
+                  ("予約", reservation or "予約の要否は公式サイトで確認")]
+        details = "".join(f'<div><dt>{esc(label)}</dt><dd>{esc(value)}</dd></div>' for label, value in fields)
+        items.append(f'<article class="museum-choice">{editorial_image(f, base)}<div class="museum-choice-body"><p class="eyebrow">{esc(f["municipality"])}</p><h2><a href="{detail}">{esc(f["name"])}</a></h2><span class="tag">{esc(badge)}</span><p class="museum-free-day">無料日：{esc(free_day)}</p><dl class="museum-facts">{details}</dl><p class="source-line">情報確認日：{esc(f.get("last_checked") or "未確認")}</p><div class="museum-choice-links"><a class="text-link" href="{detail}">施設の詳細を見る →</a><a class="text-link" href="{esc(f.get("official_url"))}" target="_blank" rel="noopener">公式の最新情報 ↗</a></div></div></article>')
+    return '<div class="museum-comparisons">' + "".join(items) + '</div>'
+
+
 def page_html(title, description, heading, intro, facilities, base, canonical, related, today=None, verification_meta="", page_path=""):
     today = today or date.today()
     cards = []
@@ -304,12 +328,18 @@ def page_html(title, description, heading, intro, facilities, base, canonical, r
         target_html = f'<p>対象条件：{esc("・".join(target_conditions))}</p>' if target_conditions else '<p>対象者：大人・一般</p>'
         cards.append(f'''<article class="facility-card">{editorial_image(f, base)}<div class="card-top"><span class="tag">{esc(f["category"])}</span><span class="muted">{esc(f["prefecture"])}・{esc(f["municipality"])}</span></div><h2><a href="{facility_url}">{esc(f["name"])}</a></h2><p class="address">{esc(f["address"])}</p><p><strong>{esc(audience)}：無料</strong></p>{target_html}<p>無料になる範囲：{esc(f.get("free_conditions", "公式サイトで確認してください。"))}</p>{visit_info_html(f, compact=True)}<p>無料日：{esc(human_date(event_date)) if event_date else ("要予約・開催日未確定" if f.get("reservation_required") else "常時無料")}</p><p>無料条件：{esc(condition)}</p><p>通常料金：{esc(f.get("regular_fee"))}</p><p>営業時間：{esc(f.get("hours") or "公式サイトで確認してください。")}</p><p>休館・休園条件：{esc(f.get("closed") or "公式サイトで確認してください。")}</p><p>最終確認日：{esc(f.get("last_checked"))}</p><p><a href="{esc(f.get("official_url"))}" target="_blank" rel="noopener">公式サイト ↗</a></p></article>''')
     listing = "\n".join(card + (ad_placement("listing-inline") if i == 3 and len(cards) > 4 else "") for i, card in enumerate(cards)) if cards else '<p class="empty">この条件で大人・一般向けに確認済みの無料日がある施設はありません。無料日や条件が未確認の施設は、無料施設として掲載していません。<a href="' + base + '">検索条件を変える</a></p>'
+    museum_guide = page_path in {"tokyo/museum/free", "kanagawa/museum/free"}
+    if museum_guide and facilities:
+        listing = museum_comparison_html(facilities, base)
     verified_dates = [f.get("last_checked") or f.get("last_verified_date") for f, _, _ in facilities if f.get("last_checked") or f.get("last_verified_date")]
     latest_checked = max(verified_dates) if verified_dates else "確認日未登録"
     related_html = "・".join(f'<a href="{esc(url)}">{esc(label)}</a>' for label, url in related)
     robots_meta = "" if facilities else '<meta name="robots" content="noindex,follow">'
+    guide_intro = ""
+    if museum_guide:
+        guide_intro = '<section class="museum-guide-intro"><h2>無料の範囲と、行ける条件から選ぼう</h2><p>いつでも入館無料の施設と、特定日だけ無料になる施設を区別しています。大人の入館・展示見学がどこまで無料か、駅やバスからの行き方、休館日、予約条件を比べてください。</p><p>プラネタリウム・企画展・体験などは、入館無料でも別料金の場合があります。予約条件の記載がない施設を「予約不要」とは扱いません。</p></section>'
     schema = {"@context": "https://schema.org", "@type": "CollectionPage", "name": title, "description": description, "url": canonical, "inLanguage": "ja", "mainEntity": {"@type": "ItemList", "numberOfItems": len(facilities), "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": f["name"], "url": f'{base}facility/{quote(f["facility_id"])}/'} for i, (f, _, _) in enumerate(facilities)]}}
-    return f'''<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">{verification_meta}{robots_meta}<title>{esc(title)}</title><meta name="description" content="{esc(description)}"><link rel="canonical" href="{esc(canonical)}"><meta property="og:locale" content="ja_JP"><meta property="og:type" content="website"><meta property="og:site_name" content="無料デー検索"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(description)}"><meta property="og:url" content="{esc(canonical)}"><meta name="twitter:card" content="summary"><link rel="icon" href="{base}favicon.svg"><link rel="stylesheet" href="{base}styles.css"><script type="application/ld+json">{json.dumps(schema, ensure_ascii=False)}</script></head><body><header class="site-header"><a class="brand" href="{base}"><span class="brand-mark">￥</span> 無料デー検索</a><a class="header-link" href="{base}">無料日を検索</a></header><main class="container"><a class="back-link" href="{base}">← トップへ</a><div class="page-heading"><span class="eyebrow">大人・一般向けの無料情報</span><h1>{esc(heading)}</h1><section class="page-context"><h2>このページで分かること</h2><p>{esc(intro)}</p><p>{len(facilities)}施設を掲載。大人・一般が対象となる確認済みルールだけで無料日を計算し、対象者限定の条件は施設ごとに表示します。掲載情報の最新確認日：{esc(latest_checked)}。各施設の確認日は一覧にも記載しています。</p><p>最新の開館・無料情報は訪問前に公式サイトをご確認ください。</p></section></div><section class="cards" aria-label="無料施設一覧">{listing}</section><section class="content-section"><h2>関連ページ</h2><p>{related_html}</p><p><a href="{esc(calendar_link(base, page_path))}">無料日カレンダーを見る</a></p></section></main><footer class="site-footer"><p><strong>無料デー検索</strong> — 施設の公式情報を確認して掲載しています。</p><p>無料条件や開館日は変更される場合があります。訪問前に公式案内をご確認ください。</p></footer></body></html>'''
+    return f'''<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">{verification_meta}{robots_meta}<title>{esc(title)}</title><meta name="description" content="{esc(description)}"><link rel="canonical" href="{esc(canonical)}"><meta property="og:locale" content="ja_JP"><meta property="og:type" content="website"><meta property="og:site_name" content="無料デー検索"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(description)}"><meta property="og:url" content="{esc(canonical)}"><meta name="twitter:card" content="summary"><link rel="icon" href="{base}favicon.svg"><link rel="stylesheet" href="{base}styles.css"><script type="application/ld+json">{json.dumps(schema, ensure_ascii=False)}</script></head><body><header class="site-header"><a class="brand" href="{base}"><span class="brand-mark">￥</span> 無料デー検索</a><a class="header-link" href="{base}">無料日を検索</a></header><main class="container"><a class="back-link" href="{base}">← トップへ</a><div class="page-heading"><span class="eyebrow">大人・一般向けの無料情報</span><h1>{esc(heading)}</h1><section class="page-context"><h2>このページで分かること</h2><p>{esc(intro)}</p><p>{len(facilities)}施設を掲載。大人・一般が対象となる確認済みルールだけで無料日を計算し、対象者限定の条件は施設ごとに表示します。掲載情報の最新確認日：{esc(latest_checked)}。各施設の確認日は一覧にも記載しています。</p><p>最新の開館・無料情報は訪問前に公式サイトをご確認ください。</p></section></div>{guide_intro}<section class="cards{' museum-guide-list' if museum_guide else ''}" aria-label="無料施設一覧">{listing}</section><section class="content-section"><h2>関連ページ</h2><p>{related_html}</p><p><a href="{esc(calendar_link(base, page_path))}">無料日カレンダーを見る</a></p></section></main><footer class="site-footer"><p><strong>無料デー検索</strong> — 施設の公式情報を確認して掲載しています。</p><p>無料条件や開館日は変更される場合があります。訪問前に公式案内をご確認ください。</p></footer></body></html>'''
 
 
 def facility_page_html(f, base, today, region_page, category_page, verification_meta="", related_facilities=()):
@@ -440,6 +470,14 @@ def main():
             if len(chosen) >= 3:
                 municipalities = list(dict.fromkeys(x[0]["municipality"] for x in chosen))
                 page_defs.append((f"{area_slug}/{CATEGORY_SLUGS[category]}/free", f"{prefecture}の無料{category}一覧｜無料日・条件｜無料デー検索", f"{prefecture}の無料{category}", f"{prefecture}で無料公開日や無料条件を確認できた{category}を、{len(chosen)}施設掲載しています。{'・'.join(municipalities[:4])}の施設を比べ、次回無料日・対象者・通常料金を確認できます。", chosen))
+
+    museum_titles = {
+        "tokyo/museum/free": ("東京の無料博物館｜大人の入館料・アクセス・予約を比較", "東京都で無料で楽しめる博物館"),
+        "kanagawa/museum/free": ("神奈川・横浜の無料博物館｜入館料・アクセス・予約を比較", "神奈川・横浜で無料で楽しめる博物館"),
+    }
+    page_defs = [(path, museum_titles[path][0] + "｜無料デー検索", museum_titles[path][1], intro, facilities)
+                 if path in museum_titles else (path, title, heading, intro, facilities)
+                 for path, title, heading, intro, facilities in page_defs]
 
     # Rolling day/week/month pages are rebuilt daily; unknown schedules never enter.
     start_week = today - timedelta(days=today.weekday())
