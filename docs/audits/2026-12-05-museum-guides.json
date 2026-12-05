@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-05",
+  "scope": "比較に必要なアクセス・予約案内の補足。料金誤記修正。施設全項目の再監査ではない。",
+  "sources": {
+    "jica-yokohama-migration-museum": {
+      "access": "馬車道駅4番出口から徒歩約8分。桜木町駅・関内駅から徒歩約15分。駐車場なし。",
+      "reservation": "個人見学の予約要否は公式へ確認。団体訪問は専用案内を確認。",
+      "source_url": "https://www.jica.go.jp/domestic/jomm/outline/information/index.html"
+    },
+    "yokohama-hasseiden-museum": {
+      "access": "市営バス「本牧市民公園前」または「本牧車庫」下車。",
+      "reservation": "通常見学の予約要否は公式案内に記載なし。講座・イベントは個別の受付条件を確認。",
+      "source_url": "https://hasseiden.yokohama-history.org/visit/hasseiden/"
+    },
+    "kanagawa-history-museum": {
+      "access": "馬車道駅3・5番出口から徒歩1分。関内駅9番出口・桜木町駅新南口から徒歩5分。一般駐車場・駐輪場なし。",
+      "reservation": "団体は事前に電話またはFAXで予約。個人の予約条件は公式へ確認。",
+      "source_url": "https://ch.kanagawa-museum.jp/guide"
+    }
+  },
+  "history_museum_correction": "高校生・65歳以上は無料ではなく常設展100円。一般300円、コレクション展無料。公式guide/faq検索結果で確認。将来の無料日の開催保証はしていない。",
+  "unresolved": "個人予約の要否は明記のある施設以外で断定しない。"
+}
