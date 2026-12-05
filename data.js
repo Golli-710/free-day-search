@@ -585,7 +585,7 @@ window.FACILITIES = [
     "https://www.city.higashiyamato.lg.jp/bunkasports/museum/1006042/1006047.html",
     "https://www.city.higashiyamato.lg.jp/bunkasports/museum/1006042/1006044.html"
   ],
-  "schedule_confirmed_until": "2026-11-30",
+  "schedule_confirmed_until": "2026-12-31",
   "lat": null,
   "lon": null,
   "closed_weekdays": [
@@ -594,6 +594,7 @@ window.FACILITIES = [
   "open_on_holidays": [
     1
   ],
+  "closed_month_days": ["12-28","12-29","12-30","12-31","01-01","01-02","01-03","01-04"],
   "closed_dates": [
     "2026-11-04",
     "2026-11-24"

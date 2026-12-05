@@ -36,3 +36,10 @@ test('new facilities honor holidays and bounded schedule confirmation',()=>{
  assert.equal(context.window.calendarCheck(get(id),new Date(d+'T00:00:00Z')),ok,id+' '+d);
  assert.equal(get('postal-museum-japan').free_rules.some(r=>r.type==='always_free'),false);
 });
+
+test('Higashiyamato December calendar excludes year-end closure but not planetarium-only maintenance',()=>{
+ const f=get('higashiyamato-local-museum');
+ for(let day=1;day<=31;day++){
+  assert.equal(context.window.calendarCheck(f,new Date('2026-12-'+String(day).padStart(2,'0')+'T00:00:00Z')),!([7,14,21,28,29,30,31].includes(day)),String(day));
+ }
+});
