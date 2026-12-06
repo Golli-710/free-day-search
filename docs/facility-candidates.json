@@ -1,0 +1,82 @@
+{
+  "created": "2026-12-05",
+  "note": "調査候補。掲載済み・公式確認済み・無料対象と同義ではない。既存施設との重複を実装前にも再確認する。",
+  "candidates": [
+    {
+      "candidate_id": "ad-museum-tokyo",
+      "name": "アドミュージアム東京",
+      "prefecture": "東京都",
+      "official_lead_url": "https://www.admt.jp/guide/visit/",
+      "status": "research_pending",
+      "missing_checks": [
+        "大人の無料範囲・料金",
+        "アクセス",
+        "開館・休館と臨時休館",
+        "予約・年齢条件",
+        "商用画像の利用条件と出典"
+      ],
+      "published": false
+    },
+    {
+      "candidate_id": "seiko-museum-ginza",
+      "name": "セイコーミュージアム銀座",
+      "prefecture": "東京都",
+      "official_lead_url": "https://museum.seiko.co.jp/use/",
+      "status": "research_pending",
+      "missing_checks": [
+        "大人の無料範囲・料金",
+        "アクセス",
+        "開館・休館と臨時休館",
+        "予約・年齢条件",
+        "商用画像の利用条件と出典"
+      ],
+      "published": false
+    },
+    {
+      "candidate_id": "intermediatheque",
+      "name": "インターメディアテク",
+      "prefecture": "東京都",
+      "official_lead_url": "https://intermediatheque.jp/ja/",
+      "status": "research_pending",
+      "missing_checks": [
+        "大人の無料範囲・料金",
+        "アクセス",
+        "開館・休館と臨時休館",
+        "予約・年齢条件",
+        "商用画像の利用条件と出典"
+      ],
+      "published": false
+    },
+    {
+      "candidate_id": "yokosuka-museum",
+      "name": "横須賀市自然・人文博物館",
+      "prefecture": "神奈川県",
+      "official_lead_url": "https://www.museum.yokosuka.kanagawa.jp/information/basic-information",
+      "status": "research_pending",
+      "missing_checks": [
+        "大人の無料範囲・料金",
+        "アクセス",
+        "開館・休館と臨時休館",
+        "予約・年齢条件",
+        "商用画像の利用条件と出典"
+      ],
+      "published": false
+    },
+    {
+      "candidate_id": "minato-history",
+      "name": "港区立郷土歴史館",
+      "prefecture": "東京都",
+      "official_lead_url": "https://www.minato-rekishi.com/access/",
+      "status": "research_pending",
+      "missing_checks": [
+        "大人の無料範囲・料金",
+        "アクセス",
+        "開館・休館と臨時休館",
+        "予約・年齢条件",
+        "商用画像の利用条件と出典"
+      ],
+      "published": false,
+      "note": "有料展示・対象者限定減免と一般無料エリアを区別。一般向けの価値が十分でなければ採用しない。"
+    }
+  ]
+}
