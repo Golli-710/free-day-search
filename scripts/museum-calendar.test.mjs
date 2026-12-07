@@ -43,3 +43,13 @@ test('Higashiyamato December calendar excludes year-end closure but not planetar
   assert.equal(context.window.calendarCheck(f,new Date('2026-12-'+String(day).padStart(2,'0')+'T00:00:00Z')),!([7,14,21,28,29,30,31].includes(day)),String(day));
  }
 });
+
+test('December museum additions preserve special opening and year-end boundaries',()=>{
+ for(const [id,day,expected] of [
+  ['ad-museum-tokyo','2026-12-25',true],['ad-museum-tokyo','2026-12-26',false],
+  ['seiko-museum-ginza','2026-12-27',true],['seiko-museum-ginza','2026-12-28',false],
+  ['intermediatheque','2026-12-14',false],['intermediatheque','2026-12-21',true],['intermediatheque','2026-12-28',true],['intermediatheque','2026-12-30',false],
+  ['yokosuka-natural-cultural-museum','2026-12-08',true],['yokosuka-natural-cultural-museum','2026-12-29',false],
+  ['nodai-food-agriculture-museum','2026-12-20',true],['nodai-food-agriculture-museum','2026-12-21',false]
+ ]) assert.equal(context.window.calendarCheck(get(id),new Date(day+'T00:00:00Z')),expected,id+' '+day);
+});

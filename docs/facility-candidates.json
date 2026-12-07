@@ -7,60 +7,48 @@
       "name": "アドミュージアム東京",
       "prefecture": "東京都",
       "official_lead_url": "https://www.admt.jp/guide/visit/",
-      "status": "research_pending",
+      "status": "implemented_pending_release",
       "missing_checks": [
-        "大人の無料範囲・料金",
-        "アクセス",
-        "開館・休館と臨時休館",
-        "予約・年齢条件",
         "商用画像の利用条件と出典"
       ],
-      "published": false
+      "published": false,
+      "verified_at": "2026-12-07"
     },
     {
       "candidate_id": "seiko-museum-ginza",
       "name": "セイコーミュージアム銀座",
       "prefecture": "東京都",
       "official_lead_url": "https://museum.seiko.co.jp/use/",
-      "status": "research_pending",
+      "status": "implemented_pending_release",
       "missing_checks": [
-        "大人の無料範囲・料金",
-        "アクセス",
-        "開館・休館と臨時休館",
-        "予約・年齢条件",
         "商用画像の利用条件と出典"
       ],
-      "published": false
+      "published": false,
+      "verified_at": "2026-12-07"
     },
     {
       "candidate_id": "intermediatheque",
       "name": "インターメディアテク",
       "prefecture": "東京都",
       "official_lead_url": "https://intermediatheque.jp/ja/",
-      "status": "research_pending",
+      "status": "implemented_pending_release",
       "missing_checks": [
-        "大人の無料範囲・料金",
-        "アクセス",
-        "開館・休館と臨時休館",
-        "予約・年齢条件",
         "商用画像の利用条件と出典"
       ],
-      "published": false
+      "published": false,
+      "verified_at": "2026-12-07"
     },
     {
-      "candidate_id": "yokosuka-museum",
+      "candidate_id": "yokosuka-natural-cultural-museum",
       "name": "横須賀市自然・人文博物館",
       "prefecture": "神奈川県",
       "official_lead_url": "https://www.museum.yokosuka.kanagawa.jp/information/basic-information",
-      "status": "research_pending",
+      "status": "implemented_pending_release",
       "missing_checks": [
-        "大人の無料範囲・料金",
-        "アクセス",
-        "開館・休館と臨時休館",
-        "予約・年齢条件",
         "商用画像の利用条件と出典"
       ],
-      "published": false
+      "published": false,
+      "verified_at": "2026-12-07"
     },
     {
       "candidate_id": "minato-history",
@@ -77,6 +65,18 @@
       ],
       "published": false,
       "note": "有料展示・対象者限定減免と一般無料エリアを区別。一般向けの価値が十分でなければ採用しない。"
+    },
+    {
+      "candidate_id": "nodai-food-agriculture-museum",
+      "name": "東京農業大学「食と農」の博物館",
+      "prefecture": "東京都",
+      "official_lead_url": "https://www.nodai.ac.jp/campus/facilities/syokutonou/cal/",
+      "status": "implemented_pending_release",
+      "verified_at": "2026-12-07",
+      "missing_checks": [
+        "商用画像の利用条件と出典"
+      ],
+      "published": false
     }
   ]
 }
