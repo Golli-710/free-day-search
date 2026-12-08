@@ -40,6 +40,15 @@ class SiteMetadataTests(unittest.TestCase):
         self.assertNotIn("未確認の駅", markup)
         self.assertIn("facility/" + facility["facility_id"] + "/", markup)
 
+    def test_museum_guide_navigation_keeps_region_and_category_filters(self):
+        for path, sibling, prefecture in [('tokyo/museum/free', 'kanagawa/museum/free/', '東京都'), ('kanagawa/museum/free', 'tokyo/museum/free/', '神奈川県')]:
+            markup = prepare_site.page_html('title', 'description', 'heading', 'intro', [], BASE, BASE + path + '/', [], page_path=path)
+            nav = re.search(r'<nav class="quick-links"[^>]*>(.*?)</nav>', markup).group(1)
+            self.assertIn(BASE + sibling, nav)
+            self.assertIn('category=' + prepare_site.urlencode({'c': '博物館'}).split('=', 1)[1], html.unescape(nav))
+            self.assertIn('prefecture=' + prepare_site.urlencode({'p': prefecture}).split('=', 1)[1], html.unescape(nav))
+            self.assertLess(markup.index('aria-label="博物館の探し方"'), markup.index('aria-label="無料施設一覧"'))
+
     def test_always_free_page_excludes_conditional_and_unverified_facilities(self):
         with tempfile.TemporaryDirectory() as directory:
             output = Path(directory) / 'site'
