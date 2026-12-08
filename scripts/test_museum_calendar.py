@@ -32,5 +32,21 @@ class MuseumCalendarTests(unittest.TestCase):
             with self.subTest(day=day):
                 self.assertEqual(prepare_site.open_on(f, date.fromisoformat(day)), expected)
 
+    def test_december_new_museums_respect_special_openings_and_closures(self):
+        cases = {
+            'ad-museum-tokyo': [('2026-12-08', True), ('2026-12-13', False), ('2026-12-25', True), ('2026-12-26', False)],
+            'seiko-museum-ginza': [('2026-12-07', False), ('2026-12-27', True), ('2026-12-28', False)],
+            'intermediatheque': [('2026-12-14', False), ('2026-12-21', True), ('2026-12-28', True), ('2026-12-29', True), ('2026-12-30', False)],
+            'yokosuka-natural-cultural-museum': [('2026-12-07', False), ('2026-12-08', True), ('2026-12-29', False)],
+            'nodai-food-agriculture-museum': [('2026-12-20', True), ('2026-12-21', False), ('2026-12-26', False)],
+        }
+        for ident, days in cases.items():
+            f = self.facilities[ident]
+            for day, expected in days:
+                with self.subTest(facility=ident, day=day):
+                    self.assertEqual(prepare_site.open_on(f, date.fromisoformat(day)), expected)
+            self.assertFalse(prepare_site.open_on(f, date(2027, 1, 5)))
+            self.assertTrue(prepare_site.approved(f))
+
 if __name__ == '__main__':
     unittest.main()
