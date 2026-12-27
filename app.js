@@ -219,7 +219,7 @@
   const visitInfo = (f, compact = false) => {
     const info = f.visit_info;
     if (info?.status !== "confirmed" || !String(info.source_url || "").startsWith("https://")) return "";
-    if (compact) return `<p>予約：${esc(info.reservation)}</p><p>アクセス：${esc(info.access)}</p>`;
+    if (compact) return `<p>予約：${esc(info.reservation || "予約条件は公式案内で確認してください。")}</p>${info.access ? `<p>アクセス：${esc(info.access)}</p>` : ""}`;
     const fields = [["無料になる範囲", "free_scope"], ["予約・団体見学", "reservation"], ["最寄駅・アクセス", "access"], ["訪問前の確認", "notes"]];
     return `<section class="content-section visit-planning"><h2>お出かけ前に確認すること</h2><dl class="info-list">${fields.filter(([, key]) => info[key]).map(([label, key]) => `<div><dt>${esc(label)}</dt><dd>${esc(info[key])}</dd></div>`).join("")}</dl><p class="source-line">訪問情報の確認日：${esc(info.verified_at)} ・ <a href="${esc(info.source_url)}">予約・アクセスの公式案内</a></p></section>`;
   };
