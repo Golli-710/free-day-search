@@ -582,8 +582,8 @@ def main():
         candidates.sort(key=lambda item: (city_key(item) != city_key(f), item['category'] != f['category'], item['facility_id']))
         (out / page_path / "index.html").write_text(facility_page_html(f, base, today, region_path, category_path, verification_meta, candidates[:3]), encoding="utf-8")
         urls.append(base + page_path + "/")
-    urls.extend(add_foundation(ROOT, out, base, verification_meta))
     urls.extend(add_guides(out, base, rows, verification_meta))
+    urls.extend(add_foundation(ROOT, out, base, verification_meta))
     add_breadcrumbs(out, base, rows, AREAS)
     sitemap = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     sitemap += [f"  <url><loc>{html.escape(url)}</loc></url>" for url in urls]

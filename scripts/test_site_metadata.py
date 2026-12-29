@@ -28,6 +28,17 @@ def build_site(output, verification=""):
 
 
 class SiteMetadataTests(unittest.TestCase):
+    def test_editorial_guide_receives_shared_analytics_and_operator_links(self):
+        with tempfile.TemporaryDirectory() as directory:
+            output = Path(directory) / 'site'
+            with patch.dict(os.environ, {"GA4_MEASUREMENT_ID": "G-TEST123"}):
+                build_site(output)
+            page = (output / 'guides/tokyo-ginza-free-museums/index.html').read_text()
+            self.assertIn('name="site-analytics" content="G-TEST123"', page)
+            self.assertEqual(page.count('analytics.js'), 1)
+            self.assertIn('aria-label="運営情報"', page)
+            self.assertIn(BASE + 'privacy/', page)
+
     def test_comparison_does_not_invent_reservation_or_hide_audience(self):
         facility = dict(prepare_site.facility_data()[0])
         facility["visit_info"] = {"status": "pending", "reservation": "予約不要", "access": "未確認の駅"}
