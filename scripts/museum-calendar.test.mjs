@@ -59,3 +59,8 @@ test('December museum additions preserve special opening and year-end boundaries
  for(const [day,expected] of [['2026-12-25',true],['2026-12-26',false],['2026-12-31',false],['2027-01-01',false],['2027-01-04',false],['2027-01-05',true],['2027-01-06',false]])
  assert.equal(context.window.calendarCheck(f,new Date(day+'T00:00:00Z')),expected,day);
  });
+
+test('January Seiko and Yokosuka closures differ from reservation system downtime',()=>{
+ for(const [id,day,expected] of [["seiko-museum-ginza", "2027-01-04", false], ["seiko-museum-ginza", "2027-01-05", true], ["seiko-museum-ginza", "2027-01-11", false], ["seiko-museum-ginza", "2027-01-19", true], ["yokosuka-natural-cultural-museum", "2027-01-03", false], ["yokosuka-natural-cultural-museum", "2027-01-04", false], ["yokosuka-natural-cultural-museum", "2027-01-05", true], ["yokosuka-natural-cultural-museum", "2027-01-11", true], ["yokosuka-natural-cultural-museum", "2027-01-12", false], ["yokosuka-natural-cultural-museum", "2027-01-18", false], ["yokosuka-natural-cultural-museum", "2027-01-25", false]]) assert.equal(context.window.calendarCheck(get(id),new Date(day+'T00:00:00Z')),expected,id+' '+day);
+ assert.equal(context.window.calendarCheck(get('yokosuka-natural-cultural-museum'),new Date('2027-02-02T00:00:00Z')),false);
+});

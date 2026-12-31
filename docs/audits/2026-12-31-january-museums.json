@@ -1,0 +1,38 @@
+{
+  "checked_at": "2026-12-31",
+  "updates": [
+    {
+      "facility_id": "yokosuka-natural-cultural-museum",
+      "source_urls": [
+        "https://www.museum.yokosuka.kanagawa.jp/",
+        "https://www.museum.yokosuka.kanagawa.jp/information/basic-information"
+      ],
+      "confirmed_january_closed_days": [
+        1,
+        2,
+        3,
+        4,
+        12,
+        18,
+        25
+      ],
+      "schedule_confirmed_until": "2027-01-31"
+    },
+    {
+      "facility_id": "seiko-museum-ginza",
+      "source_urls": [
+        "https://museum.seiko.co.jp/use/",
+        "https://museum.seiko.co.jp/information/20261127100000/",
+        "https://museum.seiko.co.jp/information/20261215180748/"
+      ],
+      "reopens": "2027-01-05",
+      "regular_closed": "Monday",
+      "reservation_system_downtime": [
+        "2027-01-18T22:00",
+        "2027-01-19T03:00"
+      ],
+      "schedule_confirmed_until": "2027-01-31"
+    }
+  ],
+  "scope": "開館予定と予約条件の部分更新。基本情報・写真の確認日は更新しない。未確認の2月以降は開館扱いしない。"
+}
