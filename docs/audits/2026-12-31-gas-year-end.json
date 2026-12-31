@@ -1,0 +1,19 @@
+{
+  "facility_id": "kodaira-gas-museum",
+  "checked_at": "2026-12-31",
+  "source_url": "https://www.gasmuseum.jp/",
+  "retrieval": "公式トップページの検索保存情報（取得時の表示は5日前クロール）。公式サイトはメンテナンス中で直接閲覧不可。",
+  "confirmed": {
+    "closure": [
+      "2026-12-26",
+      "2027-01-04"
+    ],
+    "reopening": "2027-01-05",
+    "website_maintenance": [
+      "2026-12-25T17:00",
+      "2027-01-05T10:30"
+    ]
+  },
+  "schedule_confirmed_until": "2027-01-05",
+  "follow_up": "1/5サイト復旧後に原文と1/6以降の開館予定を再確認。基本情報の確認日は変更しない。"
+}
