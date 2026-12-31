@@ -252,7 +252,7 @@ window.FACILITIES = [
     }
   ],
   "hours": "10:00〜17:00",
-  "closed": "月曜（祝日・振替休日は翌日）、年末年始。年末年始の具体的日程は未確認。",
+  "closed": "月曜（祝日・振替休日は翌日）。2026年12月26日〜2027年1月4日は年末年始休館、1月5日から開館。",
   "last_checked": "2026-11-15",
   "last_verified_date": "2026-11-15",
   "audit_status": "confirmed",
@@ -271,7 +271,7 @@ window.FACILITIES = [
     "free_scope": "入館無料。イベントの参加条件は個別案内を確認。",
     "access": "花小金井駅入口から東久留米駅西口行き西武バス、「ガスミュージアム入口」下車徒歩3分。無料駐車場30台。",
     "reservation": "団体は公式の申込用紙で事前申込み。",
-    "notes": "ガス灯や暮らしの道具を見比べたい日に。年末年始の未確認日を無料開館と表示しないため日付検索は2026年12月20日まで。",
+    "notes": "ガス灯や暮らしの道具を見比べたい日に。公式サイトは2026年12月25日17時〜2027年1月5日10時30分メンテナンス予定。年末年始休館と1月5日再開は公式サイトの検索保存情報で確認。1月6日以降の開館判定は再確認後に更新。",
     "source_url": "https://www.gasmuseum.jp/access/"
   },
   "closed_weekdays": [
@@ -283,9 +283,13 @@ window.FACILITIES = [
   "holiday_shifted_closure_weekdays": [
     1
   ],
-  "schedule_confirmed_until": "2026-12-20",
+  "schedule_confirmed_until": "2027-01-05",
+  "schedule_checked_at": "2026-12-31",
+  "closed_dates": ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29", "2026-12-30", "2026-12-31", "2027-01-01", "2027-01-02", "2027-01-03", "2027-01-04"],
   "verification_sources": [
     "https://www.gasmuseum.jp/access/",
+    "https://www.gasmuseum.jp/",
+    "https://www.gasmuseum.jp/announcement/20261217/",
     "https://www.gasmuseum.jp/gallery/",
     "https://www.gasmuseum.jp/wp-content/uploads/group.pdf"
   ]
