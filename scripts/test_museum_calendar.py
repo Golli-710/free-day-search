@@ -4,6 +4,12 @@ from datetime import date
 import prepare_site
 
 class MuseumCalendarTests(unittest.TestCase):
+    def test_january_seiko_and_yokosuka_schedule(self):
+        rows = {f["facility_id"]: f for f in prepare_site.facility_data()}
+        for ident, day, expected in [('seiko-museum-ginza', '2027-01-04', False), ('seiko-museum-ginza', '2027-01-05', True), ('seiko-museum-ginza', '2027-01-11', False), ('seiko-museum-ginza', '2027-01-19', True), ('yokosuka-natural-cultural-museum', '2027-01-03', False), ('yokosuka-natural-cultural-museum', '2027-01-04', False), ('yokosuka-natural-cultural-museum', '2027-01-05', True), ('yokosuka-natural-cultural-museum', '2027-01-11', True), ('yokosuka-natural-cultural-museum', '2027-01-12', False), ('yokosuka-natural-cultural-museum', '2027-01-18', False), ('yokosuka-natural-cultural-museum', '2027-01-25', False)]:
+            self.assertEqual(prepare_site.open_on(rows[ident], date.fromisoformat(day)), expected, ident + day)
+        self.assertFalse(prepare_site.open_on(rows["seiko-museum-ginza"], date(2027,2,2)))
+
     def test_gas_year_end_closure_and_confirmed_reopening(self):
         facility = next(f for f in prepare_site.facility_data() if f['facility_id'] == 'kodaira-gas-museum')
         for day, expected in [('2026-12-25', True), ('2026-12-26', False), ('2027-01-04', False), ('2027-01-05', True), ('2027-01-06', False)]:
@@ -50,7 +56,7 @@ class MuseumCalendarTests(unittest.TestCase):
             for day, expected in days:
                 with self.subTest(facility=ident, day=day):
                     self.assertEqual(prepare_site.open_on(f, date.fromisoformat(day)), expected)
-            self.assertFalse(prepare_site.open_on(f, date(2027, 1, 5)))
+            self.assertEqual(prepare_site.open_on(f, date(2027, 1, 5)), ident in {"seiko-museum-ginza", "yokosuka-natural-cultural-museum"})
             self.assertTrue(prepare_site.approved(f))
 
 if __name__ == '__main__':
