@@ -92,6 +92,66 @@
       "published_at": "2026-12-08",
       "release_pr": 47,
       "release_commit": "e9a601819331be8a5ea73c365664072b23ec238c"
+    },
+    {
+      "candidate_id": "boj-currency-museum",
+      "name": "日本銀行金融研究所 貨幣博物館",
+      "prefecture": "東京都",
+      "official_lead_url": "https://www.imes.boj.or.jp/cm/info/",
+      "status": "implemented_pending_release",
+      "missing_checks": [
+        "商用画像の利用条件と出典（画像は未掲載）"
+      ],
+      "published": false,
+      "verified_at": "2027-01-01"
+    },
+    {
+      "candidate_id": "setagaya-local-history-museum",
+      "name": "世田谷区立郷土資料館",
+      "prefecture": "東京都",
+      "official_lead_url": "https://www.city.setagaya.lg.jp/02423/9013.html",
+      "status": "implemented_pending_release",
+      "missing_checks": [
+        "商用画像の利用条件と出典（画像は未掲載）"
+      ],
+      "published": false,
+      "verified_at": "2027-01-01"
+    },
+    {
+      "candidate_id": "toshima-local-history-museum",
+      "name": "豊島区立郷土資料館",
+      "prefecture": "東京都",
+      "official_lead_url": "https://www.city.toshima.lg.jp/129/bunka/bunka/shiryokan/kyodoshiryokan/005989.html",
+      "status": "implemented_pending_release",
+      "missing_checks": [
+        "商用画像の利用条件と出典（画像は未掲載）"
+      ],
+      "published": false,
+      "verified_at": "2027-01-01"
+    },
+    {
+      "candidate_id": "omori-nori-museum",
+      "name": "大森 海苔のふるさと館",
+      "prefecture": "東京都",
+      "official_lead_url": "https://www.norimuseum.com/施設利用案内/",
+      "status": "implemented_pending_release",
+      "missing_checks": [
+        "商用画像の利用条件と出典（画像は未掲載）"
+      ],
+      "published": false,
+      "verified_at": "2027-01-01"
+    },
+    {
+      "candidate_id": "suzuki-shintaro-memorial-museum",
+      "name": "豊島区立鈴木信太郎記念館",
+      "prefecture": "東京都",
+      "official_lead_url": "https://www.city.toshima.lg.jp/129/bunka/bunka/shiryokan/suzuki/suzukiguide.html",
+      "status": "implemented_pending_release",
+      "missing_checks": [
+        "商用画像の利用条件と出典（画像は未掲載）"
+      ],
+      "published": false,
+      "verified_at": "2027-01-01"
     }
   ]
 }
