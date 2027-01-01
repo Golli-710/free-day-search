@@ -1,0 +1,461 @@
+{
+  "date": "2027-01-01",
+  "new_facilities": [
+    {
+      "facility_id": "boj-currency-museum",
+      "name": "日本銀行金融研究所 貨幣博物館",
+      "prefecture": "東京都",
+      "municipality": "中央区",
+      "address": "東京都中央区日本橋本石町1-3-1 日本銀行分館内",
+      "category": "博物館",
+      "regular_fee": "入館無料",
+      "free_conditions": "入館無料。物品購入や講座・体験の料金・参加条件は別に確認。",
+      "free_days": [],
+      "free_rules": [
+        {
+          "type": "always_free",
+          "label": "入館無料（開館日に限る）",
+          "eligibility": {
+            "adult_general": true,
+            "adult_eligible": true,
+            "target": "all"
+          }
+        }
+      ],
+      "hours": "9:30〜16:30（入館16:00まで）",
+      "closed": "月曜（祝休日は開館）、12月29日〜1月4日、臨時休館。",
+      "official_url": "https://www.imes.boj.or.jp/cm/info/",
+      "source_url": "https://www.imes.boj.or.jp/cm/info/",
+      "last_checked": "2027-01-01",
+      "last_verified_date": "2027-01-01",
+      "audit_status": "confirmed",
+      "schedule_checked_at": "2027-01-01",
+      "schedule_confirmed_until": "2027-01-31",
+      "verification_sources": [
+        "https://www.imes.boj.or.jp/cm/info/",
+        "https://www.imes.boj.or.jp/cm/info/access/index.html",
+        "https://www.imes.boj.or.jp/cm/info/vistfaq/index.html",
+        "https://www.imes.boj.or.jp/cm/index.html"
+      ],
+      "audit": {
+        "status": "confirmed",
+        "reviewed_at": "2027-01-01",
+        "field_status": {
+          "name": "confirmed",
+          "prefecture": "confirmed",
+          "municipality": "confirmed",
+          "address": "confirmed",
+          "regular_fee": "confirmed",
+          "free_rules": "confirmed",
+          "free_conditions": "confirmed",
+          "hours": "confirmed",
+          "closed": "confirmed",
+          "visit_info": "confirmed"
+        },
+        "issues": []
+      },
+      "visit_info": {
+        "status": "confirmed",
+        "verified_at": "2027-01-01",
+        "free_scope": "入館無料。物品購入や講座・体験は別条件。",
+        "access": "三越前駅B1出口徒歩1分、A5出口徒歩2分。東京駅日本橋口徒歩8分。駐車場なし。",
+        "reservation": "20名以上は日時の予約が必要。日本銀行本店見学は別途予約。個人の通常見学は自由見学として案内。",
+        "notes": "日本のお金の変遷を見比べたい方向け。受付で所持品検査あり。展示室内の撮影不可。2月2・3・13日の臨時休館告知あり。2月の開館判定は再確認後に更新。",
+        "source_url": "https://www.imes.boj.or.jp/cm/info/",
+        "source_urls": [
+          "https://www.imes.boj.or.jp/cm/info/",
+          "https://www.imes.boj.or.jp/cm/info/access/index.html",
+          "https://www.imes.boj.or.jp/cm/info/vistfaq/index.html",
+          "https://www.imes.boj.or.jp/cm/index.html"
+        ]
+      },
+      "closed_weekdays": [
+        1
+      ],
+      "open_on_holidays": [
+        1
+      ],
+      "closed_month_days": [
+        "12-29",
+        "12-30",
+        "12-31",
+        "01-01",
+        "01-02",
+        "01-03",
+        "01-04"
+      ],
+      "closed_dates": [
+        "2027-02-02",
+        "2027-02-03",
+        "2027-02-13"
+      ]
+    },
+    {
+      "facility_id": "setagaya-local-history-museum",
+      "name": "世田谷区立郷土資料館",
+      "prefecture": "東京都",
+      "municipality": "世田谷区",
+      "address": "東京都世田谷区世田谷1-29-18",
+      "category": "博物館",
+      "regular_fee": "入館無料",
+      "free_conditions": "入館無料。物品購入や講座・体験の料金・参加条件は別に確認。",
+      "free_days": [],
+      "free_rules": [
+        {
+          "type": "always_free",
+          "label": "入館無料（開館日に限る）",
+          "eligibility": {
+            "adult_general": true,
+            "adult_eligible": true,
+            "target": "all"
+          }
+        }
+      ],
+      "hours": "9:00〜16:30",
+      "closed": "月曜・祝日（月曜が祝日の場合は翌日も）、12月29日〜1月3日。",
+      "official_url": "https://www.city.setagaya.lg.jp/02423/9013.html",
+      "source_url": "https://www.city.setagaya.lg.jp/02423/9013.html",
+      "last_checked": "2027-01-01",
+      "last_verified_date": "2027-01-01",
+      "audit_status": "confirmed",
+      "schedule_checked_at": "2027-01-01",
+      "schedule_confirmed_until": "2027-01-31",
+      "verification_sources": [
+        "https://www.city.setagaya.lg.jp/02423/9013.html",
+        "https://www.city.setagaya.lg.jp/documents/9013/shiryoukan_pamphlet.pdf"
+      ],
+      "audit": {
+        "status": "confirmed",
+        "reviewed_at": "2027-01-01",
+        "field_status": {
+          "name": "confirmed",
+          "prefecture": "confirmed",
+          "municipality": "confirmed",
+          "address": "confirmed",
+          "regular_fee": "confirmed",
+          "free_rules": "confirmed",
+          "free_conditions": "confirmed",
+          "hours": "confirmed",
+          "closed": "confirmed",
+          "visit_info": "confirmed"
+        },
+        "issues": []
+      },
+      "visit_info": {
+        "status": "confirmed",
+        "verified_at": "2027-01-01",
+        "free_scope": "入館無料。物品購入や講座・体験は別条件。",
+        "access": "世田谷線上町駅徒歩約5分。バス「上町」徒歩約5分。専用駐車場・駐輪場なし。",
+        "reservation": "通常見学の予約要否は基本案内に記載なし。展示解説や古文書閲覧は事前問い合わせ。講座は個別に申込み。",
+        "notes": "地域の暮らしやボロ市の歴史を知りたい方向け。特別展・季節展と前後1週間は常設展示の一部を見られない場合あり。1月の季節展は1月5〜31日。",
+        "source_url": "https://www.city.setagaya.lg.jp/02423/9013.html",
+        "source_urls": [
+          "https://www.city.setagaya.lg.jp/02423/9013.html",
+          "https://www.city.setagaya.lg.jp/documents/9013/shiryoukan_pamphlet.pdf"
+        ]
+      },
+      "closed_weekdays": [
+        1
+      ],
+      "closed_holidays": true,
+      "closed_month_days": [
+        "12-29",
+        "12-30",
+        "12-31",
+        "01-01",
+        "01-02",
+        "01-03"
+      ],
+      "holiday_shifted_closure_weekdays": [
+        1
+      ]
+    },
+    {
+      "facility_id": "toshima-local-history-museum",
+      "name": "豊島区立郷土資料館",
+      "prefecture": "東京都",
+      "municipality": "豊島区",
+      "address": "東京都豊島区西池袋2-37-4 としま産業振興プラザ7階",
+      "category": "博物館",
+      "regular_fee": "入館無料",
+      "free_conditions": "入館無料。物品購入や講座・体験の料金・参加条件は別に確認。",
+      "free_days": [],
+      "free_rules": [
+        {
+          "type": "always_free",
+          "label": "入館無料（開館日に限る）",
+          "eligibility": {
+            "adult_general": true,
+            "adult_eligible": true,
+            "target": "all"
+          }
+        }
+      ],
+      "hours": "9:00〜16:30",
+      "closed": "月曜（祝休日は開館し翌平日休館）、年末年始、展示替え。2026年12月21日〜2027年1月22日は休館。",
+      "official_url": "https://www.city.toshima.lg.jp/129/bunka/bunka/shiryokan/kyodoshiryokan/005989.html",
+      "source_url": "https://www.city.toshima.lg.jp/129/bunka/bunka/shiryokan/kyodoshiryokan/005989.html",
+      "last_checked": "2027-01-01",
+      "last_verified_date": "2027-01-01",
+      "audit_status": "confirmed",
+      "schedule_checked_at": "2027-01-01",
+      "schedule_confirmed_until": "2027-01-31",
+      "verification_sources": [
+        "https://www.city.toshima.lg.jp/129/bunka/bunka/shiryokan/kyodoshiryokan/005989.html",
+        "https://www.city.toshima.lg.jp/129/bunka/bunka/shiryokan/kyodoshiryokan.html",
+        "https://www.city.toshima.lg.jp/129/2610251129.html"
+      ],
+      "audit": {
+        "status": "confirmed",
+        "reviewed_at": "2027-01-01",
+        "field_status": {
+          "name": "confirmed",
+          "prefecture": "confirmed",
+          "municipality": "confirmed",
+          "address": "confirmed",
+          "regular_fee": "confirmed",
+          "free_rules": "confirmed",
+          "free_conditions": "confirmed",
+          "hours": "confirmed",
+          "closed": "confirmed",
+          "visit_info": "confirmed"
+        },
+        "issues": []
+      },
+      "visit_info": {
+        "status": "confirmed",
+        "verified_at": "2027-01-01",
+        "free_scope": "入館無料。物品購入や講座・体験は別条件。",
+        "access": "池袋駅西口徒歩7分。駐車場なし。",
+        "reservation": "解説・団体見学は事前申込み。個人の通常見学について予約の要否は利用案内に記載なし。",
+        "notes": "豊島の地域史を調べたい方向け。展示替え休館中は訪問候補にせず、1月23日からの展示案内を確認。",
+        "source_url": "https://www.city.toshima.lg.jp/129/bunka/bunka/shiryokan/kyodoshiryokan/005989.html",
+        "source_urls": [
+          "https://www.city.toshima.lg.jp/129/bunka/bunka/shiryokan/kyodoshiryokan/005989.html",
+          "https://www.city.toshima.lg.jp/129/bunka/bunka/shiryokan/kyodoshiryokan.html",
+          "https://www.city.toshima.lg.jp/129/2610251129.html"
+        ]
+      },
+      "closed_weekdays": [
+        1
+      ],
+      "open_on_holidays": [
+        1
+      ],
+      "holiday_shifted_closure_weekdays": [
+        1
+      ],
+      "holiday_closure_shift": "next_weekday",
+      "closed_dates": [
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03",
+        "2027-01-04",
+        "2027-01-05",
+        "2027-01-06",
+        "2027-01-07",
+        "2027-01-08",
+        "2027-01-09",
+        "2027-01-10",
+        "2027-01-11",
+        "2027-01-12",
+        "2027-01-13",
+        "2027-01-14",
+        "2027-01-15",
+        "2027-01-16",
+        "2027-01-17",
+        "2027-01-18",
+        "2027-01-19",
+        "2027-01-20",
+        "2027-01-21",
+        "2027-01-22"
+      ]
+    },
+    {
+      "facility_id": "omori-nori-museum",
+      "name": "大森 海苔のふるさと館",
+      "prefecture": "東京都",
+      "municipality": "大田区",
+      "address": "東京都大田区平和の森公園2-2",
+      "category": "博物館",
+      "regular_fee": "入館無料",
+      "free_conditions": "入館無料。物品購入や講座・体験の料金・参加条件は別に確認。",
+      "free_days": [],
+      "free_rules": [
+        {
+          "type": "always_free",
+          "label": "入館無料（開館日に限る）",
+          "eligibility": {
+            "adult_general": true,
+            "adult_eligible": true,
+            "target": "all"
+          }
+        }
+      ],
+      "hours": "9:00〜17:00（6〜8月は19:00まで）",
+      "closed": "第3月曜（祝日の場合は翌日）、12月29日〜1月3日、臨時休館。",
+      "official_url": "https://www.norimuseum.com/施設利用案内/",
+      "source_url": "https://www.norimuseum.com/施設利用案内/",
+      "last_checked": "2027-01-01",
+      "last_verified_date": "2027-01-01",
+      "audit_status": "confirmed",
+      "schedule_checked_at": "2027-01-01",
+      "schedule_confirmed_until": "2027-01-31",
+      "verification_sources": [
+        "https://www.norimuseum.com/施設利用案内/",
+        "https://www.norimuseum.com/施設利用案内/団体の利用/",
+        "https://www.norimuseum.com/"
+      ],
+      "audit": {
+        "status": "confirmed",
+        "reviewed_at": "2027-01-01",
+        "field_status": {
+          "name": "confirmed",
+          "prefecture": "confirmed",
+          "municipality": "confirmed",
+          "address": "confirmed",
+          "regular_fee": "confirmed",
+          "free_rules": "confirmed",
+          "free_conditions": "confirmed",
+          "hours": "confirmed",
+          "closed": "confirmed",
+          "visit_info": "confirmed"
+        },
+        "issues": []
+      },
+      "visit_info": {
+        "status": "confirmed",
+        "verified_at": "2027-01-01",
+        "free_scope": "入館無料。物品購入や講座・体験は別条件。",
+        "access": "平和島駅・流通センター駅徒歩約15分。大森駅からバス「平和島五丁目」徒歩約3分。公園駐車場は有料。",
+        "reservation": "およそ10名以上の団体は事前連絡・予約。体験イベントは個別の申込条件を確認。通常個人見学の予約要否は案内に記載なし。",
+        "notes": "海苔養殖の道具や沿岸の暮らしに関心がある方向け。展示見学と海苔つけ等の体験イベントは分けて計画。",
+        "source_url": "https://www.norimuseum.com/施設利用案内/",
+        "source_urls": [
+          "https://www.norimuseum.com/施設利用案内/",
+          "https://www.norimuseum.com/施設利用案内/団体の利用/",
+          "https://www.norimuseum.com/"
+        ]
+      },
+      "closed_nth_weekdays": [
+        {
+          "weekday": 1,
+          "ordinal": 3
+        }
+      ],
+      "closed_month_days": [
+        "12-29",
+        "12-30",
+        "12-31",
+        "01-01",
+        "01-02",
+        "01-03"
+      ]
+    },
+    {
+      "facility_id": "suzuki-shintaro-memorial-museum",
+      "name": "豊島区立鈴木信太郎記念館",
+      "prefecture": "東京都",
+      "municipality": "豊島区",
+      "address": "東京都豊島区東池袋5-52-3",
+      "category": "博物館",
+      "regular_fee": "入館無料",
+      "free_conditions": "入館無料。物品購入や講座・体験の料金・参加条件は別に確認。",
+      "free_days": [],
+      "free_rules": [
+        {
+          "type": "always_free",
+          "label": "入館無料（開館日に限る）",
+          "eligibility": {
+            "adult_general": true,
+            "adult_eligible": true,
+            "target": "all"
+          }
+        }
+      ],
+      "hours": "9:00〜16:30",
+      "closed": "月曜（祝休日は開館し翌平日休館）、年末年始、展示替え。1月は1〜4・12・18・25日休館。",
+      "official_url": "https://www.city.toshima.lg.jp/129/bunka/bunka/shiryokan/suzuki/suzukiguide.html",
+      "source_url": "https://www.city.toshima.lg.jp/129/bunka/bunka/shiryokan/suzuki/suzukiguide.html",
+      "last_checked": "2027-01-01",
+      "last_verified_date": "2027-01-01",
+      "audit_status": "confirmed",
+      "schedule_checked_at": "2027-01-01",
+      "schedule_confirmed_until": "2027-01-31",
+      "verification_sources": [
+        "https://www.city.toshima.lg.jp/129/bunka/bunka/shiryokan/suzuki/suzukiguide.html",
+        "https://www.city.toshima.lg.jp/129/bunka/bunka/shiryokan/suzuki/suzuki.html",
+        "https://www.city.toshima.lg.jp/documents/21412/20261020110439.pdf"
+      ],
+      "audit": {
+        "status": "confirmed",
+        "reviewed_at": "2027-01-01",
+        "field_status": {
+          "name": "confirmed",
+          "prefecture": "confirmed",
+          "municipality": "confirmed",
+          "address": "confirmed",
+          "regular_fee": "confirmed",
+          "free_rules": "confirmed",
+          "free_conditions": "confirmed",
+          "hours": "confirmed",
+          "closed": "confirmed",
+          "visit_info": "confirmed"
+        },
+        "issues": []
+      },
+      "visit_info": {
+        "status": "confirmed",
+        "verified_at": "2027-01-01",
+        "free_scope": "入館無料。物品購入や講座・体験は別条件。",
+        "access": "新大塚駅徒歩約3分、大塚駅南口徒歩約8分。駐車場・駐輪場なし。",
+        "reservation": "団体見学は事前申込み。個人の通常見学について予約の要否は利用案内に記載なし。",
+        "notes": "フランス文学者の旧居や文学と美術の展示に関心がある方向け。1月日程は公式PDFの色分けを確認。",
+        "source_url": "https://www.city.toshima.lg.jp/129/bunka/bunka/shiryokan/suzuki/suzukiguide.html",
+        "source_urls": [
+          "https://www.city.toshima.lg.jp/129/bunka/bunka/shiryokan/suzuki/suzukiguide.html",
+          "https://www.city.toshima.lg.jp/129/bunka/bunka/shiryokan/suzuki/suzuki.html",
+          "https://www.city.toshima.lg.jp/documents/21412/20261020110439.pdf"
+        ]
+      },
+      "closed_weekdays": [
+        1
+      ],
+      "open_on_holidays": [
+        1
+      ],
+      "holiday_shifted_closure_weekdays": [
+        1
+      ],
+      "holiday_closure_shift": "next_weekday",
+      "closed_dates": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03",
+        "2027-01-04"
+      ]
+    }
+  ],
+  "images": "商用利用条件未確認のため全5館とも画像未掲載。共通画像で代用しない。",
+  "excluded_candidates": [
+    {
+      "name": "大田区立郷土博物館",
+      "reason": "2027年3月31日まで工事休館予定。今回は追加せず。"
+    },
+    {
+      "name": "国立公文書館",
+      "reason": "展示の料金と当面の全日程の確認未完了。今回は追加せず。"
+    }
+  ]
+}
