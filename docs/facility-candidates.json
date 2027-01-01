@@ -7,48 +7,60 @@
       "name": "アドミュージアム東京",
       "prefecture": "東京都",
       "official_lead_url": "https://www.admt.jp/guide/visit/",
-      "status": "implemented_pending_release",
+      "status": "published",
       "missing_checks": [
         "商用画像の利用条件と出典"
       ],
-      "published": false,
-      "verified_at": "2026-12-07"
+      "published": true,
+      "verified_at": "2026-12-07",
+      "published_at": "2026-12-08",
+      "release_pr": 47,
+      "release_commit": "e9a601819331be8a5ea73c365664072b23ec238c"
     },
     {
       "candidate_id": "seiko-museum-ginza",
       "name": "セイコーミュージアム銀座",
       "prefecture": "東京都",
       "official_lead_url": "https://museum.seiko.co.jp/use/",
-      "status": "implemented_pending_release",
+      "status": "published",
       "missing_checks": [
         "商用画像の利用条件と出典"
       ],
-      "published": false,
-      "verified_at": "2026-12-07"
+      "published": true,
+      "verified_at": "2026-12-07",
+      "published_at": "2026-12-08",
+      "release_pr": 47,
+      "release_commit": "e9a601819331be8a5ea73c365664072b23ec238c"
     },
     {
       "candidate_id": "intermediatheque",
       "name": "インターメディアテク",
       "prefecture": "東京都",
       "official_lead_url": "https://intermediatheque.jp/ja/",
-      "status": "implemented_pending_release",
+      "status": "published",
       "missing_checks": [
         "商用画像の利用条件と出典"
       ],
-      "published": false,
-      "verified_at": "2026-12-07"
+      "published": true,
+      "verified_at": "2026-12-07",
+      "published_at": "2026-12-08",
+      "release_pr": 47,
+      "release_commit": "e9a601819331be8a5ea73c365664072b23ec238c"
     },
     {
       "candidate_id": "yokosuka-natural-cultural-museum",
       "name": "横須賀市自然・人文博物館",
       "prefecture": "神奈川県",
       "official_lead_url": "https://www.museum.yokosuka.kanagawa.jp/information/basic-information",
-      "status": "implemented_pending_release",
+      "status": "published",
       "missing_checks": [
         "商用画像の利用条件と出典"
       ],
-      "published": false,
-      "verified_at": "2026-12-07"
+      "published": true,
+      "verified_at": "2026-12-07",
+      "published_at": "2026-12-08",
+      "release_pr": 47,
+      "release_commit": "e9a601819331be8a5ea73c365664072b23ec238c"
     },
     {
       "candidate_id": "minato-history",
@@ -71,12 +83,15 @@
       "name": "東京農業大学「食と農」の博物館",
       "prefecture": "東京都",
       "official_lead_url": "https://www.nodai.ac.jp/campus/facilities/syokutonou/cal/",
-      "status": "implemented_pending_release",
+      "status": "published",
       "verified_at": "2026-12-07",
       "missing_checks": [
         "商用画像の利用条件と出典"
       ],
-      "published": false
+      "published": true,
+      "published_at": "2026-12-08",
+      "release_pr": 47,
+      "release_commit": "e9a601819331be8a5ea73c365664072b23ec238c"
     },
     {
       "candidate_id": "boj-currency-museum",
